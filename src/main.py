@@ -1,2 +1,4 @@
-print("Name: Murad Hossain")
-print("Date: April 30, 2026")
+from utils import add, subtract
+
+print(add(5, 3))
+print(subtract(5, 3))
