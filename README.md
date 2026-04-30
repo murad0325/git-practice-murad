@@ -2,4 +2,7 @@
 
 Name: Murad Hossain
 
-This project demonstrates basic Git and GitHub operations including branching, commits, and merging.
+About: This is a simple calculator project to practice:
+* Local Git commands
+* Branching and Merging
+* Pushing to GitHub
