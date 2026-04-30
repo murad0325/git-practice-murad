@@ -1,0 +1,1 @@
+This project demonstrates Git workflow including commits, branching, and merging using a simple calculator example.
